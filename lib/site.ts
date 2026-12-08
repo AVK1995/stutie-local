@@ -9,7 +9,7 @@ export const site = {
 
 /** The CTA, verbatim from the client: a main line and a subline, always two lines. */
 export const CTA_MAIN = 'Speak 1:1 With Stutie Gupta';
-export const CTA_SUB = '15-Min Consultation To See If We Are Right For You';
+export const CTA_SUB = 'Free 15-Min Consultation To See If Her Approach Is Right For You';
 
 /* Neutral labels for the GA4 item. They never reach Meta. */
 export const PRODUCT_LABEL = 'Private Call';
